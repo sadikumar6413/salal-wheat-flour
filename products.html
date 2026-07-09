@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SALAL WHEAT FLOUR - Premium products and services including wheat flour and wheat bran for households, bakeries, and businesses." />
+  <meta name="keywords" content="wheat flour, wheat bran, flour products, flour manufacturing services, Nigeria, Katsina" />
+  <meta name="author" content="SALAL WHEAT FLOUR" />
+
+  <title>Products &amp; Services | SALAL WHEAT FLOUR</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="SALAL WHEAT FLOUR Home">
+        <div class="nav-logo-img" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 22px;"><img src="logo.jpg" alt=""></div>
+        <span class="nav-logo-text">
+          SALAL WHEAT FLOUR
+          <span>Pure Quality, Trusted Every Day</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Products &amp; Services</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO BANNER -->
+    <section class="page-hero" aria-label="Products and Services banner">
+      <div class="page-hero-bg"></div>
+      <div class="container">
+        <div data-reveal="fadeUp">
+          <h1>Our Products &amp; Services</h1>
+          <p>Discover premium-quality wheat flour and wheat bran, backed by professional services you can trust.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="section" id="products" aria-label="Our Products">
+      <div class="container">
+        <div class="text-center" data-reveal="fadeUp">
+          <span class="section-label">Products</span>
+          <h2 class="section-title">Premium Quality Products</h2>
+          <p class="section-subtitle">Carefully milled and processed to deliver the highest standards of quality, taste, and nutrition.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product 1: Wheat Flour -->
+          <div class="product-card" data-reveal="fadeLeft">
+            <div class="product-card-image">
+              <!-- Replace with actual product image: images/products/wheat-flour.jpg -->
+              <div class="img-placeholder" style="width:100%;height:100%;border-radius:0;background:linear-gradient(135deg, #F3E5AB, #E8D48B);display:flex;flex-direction:column;gap:8px;">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#8D4E2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><img src="flour.jpg" alt=""></svg>
+                <span style="color:#8D4E2F;font-weight:500;font-size:14px;">Wheat Flour</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3>Wheat Flour</h3>
+              <p>Premium-quality wheat flour suitable for homes, bakeries, restaurants, hotels, food industries, and commercial use. Our flour delivers consistent performance and excellent results for all your baking and cooking needs.</p>
+              <div class="product-sizes">
+                <span class="product-size-badge">25kg Bag</span>
+                <span class="product-size-badge">50kg Bag</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2: Wheat Bran -->
+          <div class="product-card" data-reveal="fadeRight">
+            <div class="product-card-image">
+              <!-- Replace with actual product image: images/products/wheat-bran.jpg -->
+              <div class="img-placeholder" style="width:100%;height:100%;border-radius:0;background:linear-gradient(135deg, #D4A574, #C4956A);display:flex;flex-direction:column;gap:8px;">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#6B4226" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><img src="bran.jpg" alt="Bran"></svg>
+                <span style="color:#6B4226;font-weight:500;font-size:14px;">Wheat Bran</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3>Wheat Bran</h3>
+              <p>High-quality wheat bran processed for livestock feed and agricultural purposes while maintaining excellent nutritional value. Rich in fiber and essential nutrients for healthy animal growth.</p>
+              <div class="product-sizes">
+                <span class="product-size-badge">25kg Bag</span>
+                <span class="product-size-badge">50kg Bag</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION (Products Page) -->
+    <section class="section section-alt" id="services-page" aria-label="Our Services">
+      <div class="container">
+        <div class="text-center" data-reveal="fadeUp">
+          <span class="section-label">Services</span>
+          <h2 class="section-title">Professional Services</h2>
+          <p class="section-subtitle">End-to-end flour milling and supply services designed to meet the unique needs of every customer.</p>
+        </div>
+
+        <div class="services-grid" data-stagger>
+          <div class="service-card" data-reveal="fadeUp">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h4>Flour Manufacturing</h4>
+            <p>Premium-quality wheat flour production using modern milling technology and strict quality control processes.</p>
+          </div>
+          <div class="service-card" data-reveal="fadeUp" data-delay="100">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h4>Wheat Processing</h4>
+            <p>Professional wheat cleaning, conditioning, and milling services ensuring optimal flour quality and extraction.</p>
+          </div>
+          <div class="service-card" data-reveal="fadeUp" data-delay="200">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h4>Wholesale Supply</h4>
+            <p>Bulk flour and wheat bran supply for bakeries, food industries, and commercial businesses at competitive rates.</p>
+          </div>
+          <div class="service-card" data-reveal="fadeUp" data-delay="300">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h4>Retail Distribution</h4>
+            <p>Wide retail distribution network making our products easily accessible to households and small businesses.</p>
+          </div>
+          <div class="service-card" data-reveal="fadeUp" data-delay="400">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h4>Bulk Orders</h4>
+            <p>Specialized bulk order handling for large-scale customers with flexible delivery schedules and pricing.</p>
+          </div>
+          <div class="service-card" data-reveal="fadeUp" data-delay="500">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h4>Delivery Services</h4>
+            <p>Reliable and timely delivery services ensuring your orders reach you safely and on schedule.</p>
+          </div>
+          <div class="service-card" data-reveal="fadeUp" data-delay="600">
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h4>Commercial Supply</h4>
+            <p>Consistent, high-volume flour supply for commercial bakeries, hotels, restaurants, and food manufacturers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CALL-TO-ACTION -->
+    <section class="cta-section" aria-label="Contact Call to Action">
+      <div class="container">
+        <div data-reveal="fadeUp">
+          <h2>Need Bulk Supply or Custom Orders?</h2>
+          <p>Contact us today to discuss your requirements. We offer competitive pricing for bulk and wholesale orders.</p>
+          <a href="contact.html" class="btn btn-accent btn-lg">Contact Us Today</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--  FOOTER-->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+            <div style="width: 48px; height: 48px; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 20px;"><img src="logo.jpg" alt=""></div>
+            <div>
+              <h3>SALAL WHEAT FLOUR</h3>
+              <span>Pure Quality, Trusted Every Day</span>
+            </div>
+          </div>
+          <p>SALAL WHEAT FLOUR is a trusted Nigerian flour and wheat bran manufacturing company committed to producing premium-quality wheat flour and nutritious wheat bran for households, bakeries, and businesses across Nigeria.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products &amp; Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Information</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="footer-contact-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>Opposite Passport Office, Daura Town, Katsina State, Nigeria</span>
+            </li>
+            <li>
+              <span class="footer-contact-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span>08100948535<br />08035621024</span>
+            </li>
+            <li>
+              <span class="footer-contact-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span><a href="mailto:info@salalwheatflour.com" style="color: rgba(255,255,255,0.6);">info@salalwheatflour.com</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SALAL WHEAT FLOUR. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
